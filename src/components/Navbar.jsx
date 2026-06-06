@@ -33,8 +33,8 @@ const Navbar = () => {
   ];
 
   return (
-    <nav className={`fixed w-full z-50 transition-all duration-500 ${scrolled ? 'bg-dark-900/80 backdrop-blur-xl border-b border-white/5 py-4' : 'bg-transparent py-6'}`}>
-      <div className="max-w-7xl mx-auto px-6 lg:px-12">
+    <nav className={`fixed w-full z-50 transition-all duration-500 ${scrolled ? 'bg-dark-900/80 backdrop-blur-xl border-b border-white/5 py-3 sm:py-4' : 'bg-transparent py-4 sm:py-6'}`}>
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
         <div className="flex justify-between items-center">
           <Link to="/" className="text-2xl font-space font-bold tracking-tighter flex items-center gap-2 group">
             <div className="w-8 h-8 bg-white text-dark-900 flex items-center justify-center rounded-lg group-hover:bg-cyber-400 transition-colors">V</div>

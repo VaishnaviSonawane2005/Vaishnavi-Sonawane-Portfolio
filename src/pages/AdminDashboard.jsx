@@ -486,63 +486,63 @@ const AdminDashboard = () => {
   };
 
   return (
-    <div className="min-h-screen pt-24 pb-12 px-4 max-w-7xl mx-auto relative z-10">
-      <div className="flex justify-between items-center mb-8 glass-panel p-6 rounded-2xl">
+    <div className="min-h-screen pt-20 sm:pt-24 pb-8 sm:pb-12 px-3 sm:px-4 max-w-7xl mx-auto relative z-10">
+      <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6 sm:mb-8 glass-panel p-4 sm:p-6 rounded-2xl">
         <div>
-          <h1 className="text-2xl font-bold text-white">CMS Admin Dashboard</h1>
-          <p className="text-primary-400 text-sm">Manage your portfolio content securely here.</p>
+          <h1 className="text-xl sm:text-2xl font-bold text-white">CMS Admin Dashboard</h1>
+          <p className="text-primary-400 text-xs sm:text-sm">Manage your portfolio content securely here.</p>
         </div>
-        <div className="flex gap-4">
-          <Button variant="outline" onClick={() => navigate('/')} className="text-sm py-2">View Live Site</Button>
-          <Button onClick={handleLogout} className="text-sm py-2"><LogOut size={16} /> Logout</Button>
+        <div className="flex gap-3 w-full sm:w-auto">
+          <Button variant="outline" onClick={() => navigate('/')} className="text-xs sm:text-sm py-1.5 sm:py-2 flex-1 sm:flex-none">View Live Site</Button>
+          <Button onClick={handleLogout} className="text-xs sm:text-sm py-1.5 sm:py-2 flex-1 sm:flex-none justify-center"><LogOut size={16} /> Logout</Button>
         </div>
       </div>
 
-      <div className="grid md:grid-cols-4 gap-8">
+      <div className="grid md:grid-cols-4 gap-4 sm:gap-8">
         {/* Sidebar Navigation */}
         <div className="md:col-span-1 space-y-4">
-          <div className="glass-panel p-4 rounded-2xl flex flex-col gap-2">
+          <div className="glass-panel p-2 sm:p-4 rounded-2xl flex flex-row md:flex-col gap-2 overflow-x-auto snap-x no-scrollbar">
             <button 
               onClick={() => setActiveTab('messages')}
-              className={`flex items-center gap-3 p-3 rounded-xl transition-all ${activeTab === 'messages' ? 'bg-primary-500 text-white' : 'text-gray-400 hover:bg-white/5 hover:text-white'}`}
+              className={`flex-shrink-0 snap-center flex items-center gap-2 sm:gap-3 p-2 sm:p-3 rounded-xl transition-all whitespace-nowrap ${activeTab === 'messages' ? 'bg-primary-500 text-white' : 'text-gray-400 hover:bg-white/5 hover:text-white'}`}
             >
-              <Mail size={18} /> Messages
+              <Mail size={18} /> <span className="text-sm sm:text-base">Messages</span>
             </button>
             <button 
               onClick={() => setActiveTab('about')}
-              className={`flex items-center gap-3 p-3 rounded-xl transition-all ${activeTab === 'about' ? 'bg-primary-500 text-white' : 'text-gray-400 hover:bg-white/5 hover:text-white'}`}
+              className={`flex-shrink-0 snap-center flex items-center gap-2 sm:gap-3 p-2 sm:p-3 rounded-xl transition-all whitespace-nowrap ${activeTab === 'about' ? 'bg-primary-500 text-white' : 'text-gray-400 hover:bg-white/5 hover:text-white'}`}
             >
-              <User size={18} /> About Me
+              <User size={18} /> <span className="text-sm sm:text-base">About Me</span>
             </button>
             <button 
               onClick={() => setActiveTab('projects')}
-              className={`flex items-center gap-3 p-3 rounded-xl transition-all ${activeTab === 'projects' ? 'bg-primary-500 text-white' : 'text-gray-400 hover:bg-white/5 hover:text-white'}`}
+              className={`flex-shrink-0 snap-center flex items-center gap-2 sm:gap-3 p-2 sm:p-3 rounded-xl transition-all whitespace-nowrap ${activeTab === 'projects' ? 'bg-primary-500 text-white' : 'text-gray-400 hover:bg-white/5 hover:text-white'}`}
             >
-              <FolderGit2 size={18} /> Projects
+              <FolderGit2 size={18} /> <span className="text-sm sm:text-base">Projects</span>
             </button>
             <button 
               onClick={() => setActiveTab('skills')}
-              className={`flex items-center gap-3 p-3 rounded-xl transition-all ${activeTab === 'skills' ? 'bg-primary-500 text-white' : 'text-gray-400 hover:bg-white/5 hover:text-white'}`}
+              className={`flex-shrink-0 snap-center flex items-center gap-2 sm:gap-3 p-2 sm:p-3 rounded-xl transition-all whitespace-nowrap ${activeTab === 'skills' ? 'bg-primary-500 text-white' : 'text-gray-400 hover:bg-white/5 hover:text-white'}`}
             >
-              <CodeIcon size={18} /> Skills
+              <CodeIcon size={18} /> <span className="text-sm sm:text-base">Skills</span>
             </button>
             <button 
               onClick={() => setActiveTab('internships')}
-              className={`flex items-center gap-3 p-3 rounded-xl transition-all ${activeTab === 'internships' ? 'bg-primary-500 text-white' : 'text-gray-400 hover:bg-white/5 hover:text-white'}`}
+              className={`flex-shrink-0 snap-center flex items-center gap-2 sm:gap-3 p-2 sm:p-3 rounded-xl transition-all whitespace-nowrap ${activeTab === 'internships' ? 'bg-primary-500 text-white' : 'text-gray-400 hover:bg-white/5 hover:text-white'}`}
             >
-              <Briefcase size={18} /> Internships
+              <Briefcase size={18} /> <span className="text-sm sm:text-base">Internships</span>
             </button>
             <button 
               onClick={() => setActiveTab('trainings')}
-              className={`flex items-center gap-3 p-3 rounded-xl transition-all ${activeTab === 'trainings' ? 'bg-primary-500 text-white' : 'text-gray-400 hover:bg-white/5 hover:text-white'}`}
+              className={`flex-shrink-0 snap-center flex items-center gap-2 sm:gap-3 p-2 sm:p-3 rounded-xl transition-all whitespace-nowrap ${activeTab === 'trainings' ? 'bg-primary-500 text-white' : 'text-gray-400 hover:bg-white/5 hover:text-white'}`}
             >
-              <GraduationCap size={18} /> Training
+              <GraduationCap size={18} /> <span className="text-sm sm:text-base">Training</span>
             </button>
             <button 
               onClick={() => setActiveTab('certificates')}
-              className={`flex items-center gap-3 p-3 rounded-xl transition-all ${activeTab === 'certificates' ? 'bg-primary-500 text-white' : 'text-gray-400 hover:bg-white/5 hover:text-white'}`}
+              className={`flex-shrink-0 snap-center flex items-center gap-2 sm:gap-3 p-2 sm:p-3 rounded-xl transition-all whitespace-nowrap ${activeTab === 'certificates' ? 'bg-primary-500 text-white' : 'text-gray-400 hover:bg-white/5 hover:text-white'}`}
             >
-              <Award size={18} /> Certificates
+              <Award size={18} /> <span className="text-sm sm:text-base">Certificates</span>
             </button>
           </div>
 
@@ -560,24 +560,24 @@ const AdminDashboard = () => {
 
         {/* Content Area */}
         <div className="md:col-span-3">
-          <div className="glass-panel p-6 rounded-2xl min-h-[500px]">
+          <div className="glass-panel p-4 sm:p-6 rounded-2xl min-h-[400px] sm:min-h-[500px]">
             {loading ? <p className="text-gray-400 text-center py-8">Loading data...</p> : (
               <>
                 {/* MESSAGES TAB */}
                 {activeTab === 'messages' && (
                   <div>
-                    <h2 className="text-xl font-semibold text-white mb-6 border-b border-white/10 pb-4">Received Messages</h2>
+                    <h2 className="text-lg sm:text-xl font-semibold text-white mb-4 sm:mb-6 border-b border-white/10 pb-3 sm:pb-4">Received Messages</h2>
                     {messages.length === 0 ? (
                       <p className="text-gray-400">No messages yet.</p>
                     ) : (
                       <div className="space-y-4">
                         {messages.map(msg => (
-                          <div key={msg.id} className="bg-dark-900/50 p-4 rounded-xl border border-white/5">
-                            <div className="flex justify-between items-start mb-2">
-                              <div><h4 className="text-white font-medium">{msg.name}</h4><p className="text-primary-400 text-sm">{msg.email}</p></div>
-                              <span className="text-xs text-gray-500">{msg.createdAt?.toDate().toLocaleDateString() || 'Recently'}</span>
+                          <div key={msg.id} className="bg-dark-900/50 p-3 sm:p-4 rounded-xl border border-white/5">
+                            <div className="flex flex-col sm:flex-row justify-between items-start mb-2 gap-2">
+                              <div><h4 className="text-sm sm:text-base text-white font-medium">{msg.name}</h4><p className="text-primary-400 text-xs sm:text-sm">{msg.email}</p></div>
+                              <span className="text-[10px] sm:text-xs text-gray-500">{msg.createdAt?.toDate().toLocaleDateString() || 'Recently'}</span>
                             </div>
-                            <p className="text-gray-300 text-sm mt-4 p-4 bg-black/20 rounded-lg">{msg.message}</p>
+                            <p className="text-gray-300 text-xs sm:text-sm mt-3 sm:mt-4 p-3 sm:p-4 bg-black/20 rounded-lg">{msg.message}</p>
                           </div>
                         ))}
                       </div>

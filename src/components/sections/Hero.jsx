@@ -5,12 +5,12 @@ import Button from '../Button';
 
 const Hero = () => {
   return (
-    <section id="hero" className="min-h-screen flex items-center justify-center pt-20 relative z-10 px-6 overflow-hidden">
+    <section id="hero" className="min-h-screen flex items-center justify-center pt-16 sm:pt-20 relative z-10 px-4 sm:px-6 overflow-hidden">
       {/* Abstract Cyber Elements */}
       <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-cyber-500/10 rounded-full blur-[100px] animate-pulse-glow"></div>
       <div className="absolute bottom-1/4 left-1/4 w-96 h-96 bg-violet-500/10 rounded-full blur-[100px] animate-pulse-glow" style={{ animationDelay: '2s' }}></div>
 
-      <div className="max-w-5xl mx-auto w-full grid lg:grid-cols-2 gap-12 items-center">
+      <div className="max-w-5xl mx-auto w-full grid lg:grid-cols-2 gap-6 lg:gap-12 items-center">
         
         {/* Text Content */}
         <div className="text-left relative z-20">
@@ -19,21 +19,21 @@ const Hero = () => {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
           >
-            <div className="flex items-center gap-2 mb-6">
-              <Terminal size={16} className="text-cyber-400" />
-              <span className="text-cyber-400 font-space tracking-[0.2em] uppercase text-xs font-semibold">
+            <div className="flex items-center gap-2 mb-3 sm:mb-6">
+              <Terminal size={14} className="text-cyber-400 sm:w-4 sm:h-4" />
+              <span className="text-cyber-400 font-space tracking-[0.2em] uppercase text-[9px] sm:text-xs font-semibold">
                 System Initialized
               </span>
             </div>
             
-            <h1 className="text-5xl md:text-7xl font-space font-bold mb-6 leading-[1.1] tracking-tight">
+            <h1 className="text-3xl sm:text-5xl md:text-7xl font-space font-bold mb-3 sm:mb-6 leading-[1.1] tracking-tight">
               Engineering <br/>
               <span className="text-white">Secure</span> <span className="text-gradient font-light italic">Futures.</span>
             </h1>
           </motion.div>
 
           <motion.p 
-            className="text-lg md:text-xl text-gray-400 mb-10 max-w-lg font-light leading-relaxed"
+            className="text-base sm:text-lg md:text-xl text-gray-400 mb-8 sm:mb-10 max-w-lg font-light leading-relaxed"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
@@ -42,7 +42,7 @@ const Hero = () => {
           </motion.p>
 
           <motion.div 
-            className="flex flex-col sm:flex-row items-start gap-4"
+            className="flex flex-col sm:flex-row items-stretch sm:items-start gap-3 sm:gap-4 w-full sm:w-auto"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4, ease: "easeOut" }}

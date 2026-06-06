@@ -23,15 +23,15 @@ const Projects = () => {
   }, []);
 
   return (
-    <section id="projects" className="py-24 relative z-10">
-      <div className="max-w-7xl mx-auto px-6 lg:px-12">
+    <section id="projects" className="py-12 sm:py-24 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="mb-16 flex flex-col items-start"
+          className="mb-8 sm:mb-16 flex flex-col items-start"
         >
-          <h2 className="text-4xl md:text-5xl font-space font-bold mb-4">
+          <h2 className="text-2xl sm:text-4xl md:text-5xl font-space font-bold mb-3 sm:mb-4">
             Deployment <span className="text-cyber-400">Logs</span>
           </h2>
           <div className="w-12 h-1 bg-gradient-to-r from-cyber-400 to-violet-500 rounded-full"></div>
@@ -44,7 +44,7 @@ const Projects = () => {
             ))}
           </div>
         ) : (
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid md:grid-cols-2 gap-6 sm:gap-8">
             {projects.map((project, idx) => (
               <motion.div
                 key={project.id}
@@ -57,35 +57,35 @@ const Projects = () => {
                 {/* Glowing Background Effect */}
                 <div className="absolute -inset-[1px] bg-gradient-to-r from-cyber-400 to-violet-500 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-sm"></div>
                 
-                <div className="relative h-full bg-dark-900 border border-white/10 rounded-2xl p-8 flex flex-col">
+                <div className="relative h-full bg-dark-900 border border-white/10 rounded-2xl p-5 sm:p-8 flex flex-col">
                   {/* Top Bar */}
-                  <div className="flex justify-between items-start mb-6">
-                    <div className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-cyber-400">
-                      <FolderGit2 size={20} />
+                  <div className="flex justify-between items-start mb-4 sm:mb-6">
+                    <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-white/5 flex items-center justify-center text-cyber-400">
+                      <FolderGit2 size={18} className="sm:w-5 sm:h-5" />
                     </div>
                     <div className="flex gap-3">
                       {project.githubLink && (
                         <a href={project.githubLink} target="_blank" rel="noreferrer" className="text-gray-400 hover:text-white transition-colors">
-                          <Github size={20} />
+                          <Github size={18} className="sm:w-5 sm:h-5" />
                         </a>
                       )}
                       {project.liveLink && (
                         <a href={project.liveLink} target="_blank" rel="noreferrer" className="text-gray-400 hover:text-cyber-400 transition-colors">
-                          <ExternalLink size={20} />
+                          <ExternalLink size={18} className="sm:w-5 sm:h-5" />
                         </a>
                       )}
                     </div>
                   </div>
 
                   {/* Content */}
-                  <h3 className="text-2xl font-space font-bold text-white mb-2 group-hover:text-cyber-400 transition-colors">
+                  <h3 className="text-xl sm:text-2xl font-space font-bold text-white mb-2 group-hover:text-cyber-400 transition-colors">
                     {project.title}
                   </h3>
-                  <p className="text-violet-400 font-space text-sm tracking-wide uppercase mb-4">
+                  <p className="text-violet-400 font-space text-[10px] sm:text-sm tracking-wide uppercase mb-3 sm:mb-4">
                     {project.subtitle}
                   </p>
                   
-                  <p className="text-gray-400 leading-relaxed font-light mb-8 flex-grow">
+                  <p className="text-gray-400 leading-relaxed font-light text-sm sm:text-base mb-6 sm:mb-8 flex-grow">
                     {project.description}
                   </p>
                   

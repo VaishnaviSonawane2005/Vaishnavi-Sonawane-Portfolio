@@ -41,15 +41,15 @@ const Experience = () => {
     .sort((a, b) => (a.order || 0) - (b.order || 0));
 
   return (
-    <section id="experience" className="py-24 relative z-10">
-      <div className="max-w-4xl mx-auto px-6 lg:px-12">
+    <section id="experience" className="py-12 sm:py-24 relative z-10">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-12">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="mb-16 flex flex-col items-center text-center"
+          className="mb-8 sm:mb-16 flex flex-col items-center text-center"
         >
-          <h2 className="text-4xl md:text-5xl font-space font-bold mb-4">
+          <h2 className="text-2xl sm:text-4xl md:text-5xl font-space font-bold mb-3 sm:mb-4">
             Operational <span className="text-violet-400">History</span>
           </h2>
           <div className="w-12 h-1 bg-gradient-to-r from-violet-400 to-cyber-400 rounded-full"></div>
@@ -89,16 +89,16 @@ const Experience = () => {
                     <div className="hidden md:block md:w-1/2"></div>
 
                     {/* Content Card */}
-                    <div className={`w-full md:w-1/2 pl-8 md:pl-0 ${isEven ? 'md:pr-12 text-left md:text-right' : 'md:pl-12 text-left'}`}>
-                      <div className="glass-panel p-6 sm:p-8 rounded-2xl group hover:border-violet-400/50 transition-colors">
+                    <div className={`w-full md:w-1/2 pl-6 sm:pl-8 md:pl-0 ${isEven ? 'md:pr-12 text-left md:text-right' : 'md:pl-12 text-left'}`}>
+                      <div className="glass-panel p-4 sm:p-6 md:p-8 rounded-2xl group hover:border-violet-400/50 transition-colors">
                         <div className="flex items-center justify-between mb-2">
-                          <p className="text-cyber-400 font-space text-sm font-semibold tracking-widest uppercase">{exp.date}</p>
-                          {exp.category && <span className="text-xs text-gray-500 uppercase tracking-widest">{exp.category}</span>}
+                          <p className="text-cyber-400 font-space text-[10px] sm:text-sm font-semibold tracking-widest uppercase">{exp.date}</p>
+                          {exp.category && <span className="text-[10px] sm:text-xs text-gray-500 uppercase tracking-widest">{exp.category}</span>}
                         </div>
-                        <h3 className="text-2xl font-bold text-white mb-1 group-hover:text-violet-400 transition-colors">{exp.title}</h3>
-                        <p className="text-gray-400 font-space text-sm mb-4">{exp.organization || exp.company}</p>
+                        <h3 className="text-xl sm:text-2xl font-bold text-white mb-1 group-hover:text-violet-400 transition-colors">{exp.title}</h3>
+                        <p className="text-gray-400 font-space text-xs sm:text-sm mb-3 sm:mb-4">{exp.organization || exp.company}</p>
                         
-                        <ul className={`list-none space-y-3 mt-4 text-gray-400 font-light text-sm ${isEven ? 'md:mr-0' : ''}`}>
+                        <ul className={`list-none space-y-2 sm:space-y-3 mt-3 sm:mt-4 text-gray-400 font-light text-xs sm:text-sm ${isEven ? 'md:mr-0' : ''}`}>
                           {(exp.points || []).map((point, pIdx) => (
                             <li key={pIdx} className="leading-relaxed">{point}</li>
                           ))}
