@@ -68,7 +68,7 @@ const Contact = () => {
                     value={formData.name}
                     onChange={(e) => setFormData({...formData, name: e.target.value})}
                     className="w-full bg-dark-900 border border-white/10 rounded-xl px-3 py-2 sm:px-4 sm:py-3 text-sm sm:text-base text-white focus:outline-none focus:border-cyber-400 transition-colors font-space"
-                    placeholder="John Doe"
+                    placeholder="Vaishnavi S."
                   />
                 </div>
                 <div>
@@ -80,12 +80,12 @@ const Contact = () => {
                     value={formData.email}
                     onChange={(e) => setFormData({...formData, email: e.target.value})}
                     className="w-full bg-dark-900 border border-white/10 rounded-xl px-3 py-2 sm:px-4 sm:py-3 text-sm sm:text-base text-white focus:outline-none focus:border-cyber-400 transition-colors font-space"
-                    placeholder="john@example.com"
+                    placeholder="vds@gmail.com"
                   />
                 </div>
               </div>
               <div>
-                  <label htmlFor="message" className="block text-[10px] sm:text-xs font-space font-semibold text-gray-500 uppercase tracking-widest mb-2">Payload</label>
+                  <label htmlFor="message" className="block text-[10px] sm:text-xs font-space font-semibold text-gray-500 uppercase tracking-widest mb-2">Message</label>
                 <textarea 
                   id="message" 
                   required
@@ -93,7 +93,7 @@ const Contact = () => {
                   value={formData.message}
                   onChange={(e) => setFormData({...formData, message: e.target.value})}
                   className="w-full bg-dark-900 border border-white/10 rounded-xl px-3 py-2 sm:px-4 sm:py-3 text-sm sm:text-base text-white focus:outline-none focus:border-cyber-400 transition-colors font-space resize-none"
-                  placeholder="Initiate transmission..."
+                  placeholder="Enter your message here..."
                 ></textarea>
               </div>
               <div className="pt-2">
